@@ -1,0 +1,36 @@
+# Include everything from the Android projects' own .gitignore rules
+.gradle/
+build/
+**/build/
+.kotlin/
+.idea/
+*.iml
+local.properties
+captures/
+.cxx/
+.externalNativeBuild/
+*.apk
+*.aab
+*.log
+*.hprof
+
+# ===== Working/helper files (not part of the submission) =====
+_work/
+RESUME_HERE.md
+Syed_Muhammad_Abdullah_Gillani_24/
+
+# ===== Instructor task sheets and generated archives =====
+LAB TASK *.docx
+*.zip
+*.rar
+*.7z
+
+# ===== Office temp/lock files =====
+~$*
+*.tmp
+
+# ===== OS / editor files =====
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/

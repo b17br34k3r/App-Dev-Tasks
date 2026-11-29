@@ -1,11 +1,71 @@
-*.iml
-.gradle
-/local.properties
-/.idea
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+# ===== Gradle =====
+.gradle/
+build/
+**/build/
+gradle-app.setting
+!gradle-wrapper.jar
+.gradletasknamecache
+
+# ===== Kotlin =====
+.kotlin/
+*.salive
+
+# ===== Local configuration (machine-specific, may hold SDK paths/secrets) =====
 local.properties
-.kotlin
+*.keystore
+*.jks
+keystore.properties
+secrets.properties
+google-services.json
+.env
+.env.*
+
+# ===== Android Studio / IntelliJ =====
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+captures/
+.navigation/
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# ===== Build outputs and artifacts =====
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+release/
+output-metadata.json
+lint-results*.html
+lint-results*.xml
+lint/intermediates/
+lint/generated/
+lint/outputs/
+lint/tmp/
+
+# ===== Logs and crash dumps =====
+*.log
+hs_err_pid*
+replay_pid*
+
+# ===== OS / editor files =====
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.swp
+*~
+.vscode/
+.fleet/
+
+# ===== Archives (submission zips are made separately) =====
+*.zip
+*.rar
+*.7z
